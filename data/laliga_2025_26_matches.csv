@@ -1,0 +1,381 @@
+match_id,home_team,away_team,home_goals,away_goals,outcome,season
+1,Real Madrid,Barcelona,3,0,0,2025/26
+2,Real Madrid,Girona,3,2,1,2025/26
+3,Real Madrid,Atletico Madrid,1,2,1,2025/26
+4,Real Madrid,Athletic Bilbao,1,1,0,2025/26
+5,Real Madrid,Real Sociedad,2,0,-1,2025/26
+6,Real Madrid,Sevilla,1,3,0,2025/26
+7,Real Madrid,Valencia,2,1,1,2025/26
+8,Real Madrid,Real Betis,2,1,-1,2025/26
+9,Real Madrid,Villarreal,6,0,1,2025/26
+10,Real Madrid,Las Palmas,2,1,1,2025/26
+11,Real Madrid,Getafe,1,1,1,2025/26
+12,Real Madrid,Mallorca,2,2,-1,2025/26
+13,Real Madrid,Osasuna,0,0,-1,2025/26
+14,Real Madrid,Rayo Vallecano,3,0,1,2025/26
+15,Real Madrid,Celta Vigo,4,2,1,2025/26
+16,Real Madrid,Alaves,3,0,0,2025/26
+17,Real Madrid,Cadiz,4,0,1,2025/26
+18,Real Madrid,Leganes,1,0,0,2025/26
+19,Real Madrid,Espanyol,5,1,1,2025/26
+20,Barcelona,Real Madrid,2,1,-1,2025/26
+21,Barcelona,Girona,1,2,-1,2025/26
+22,Barcelona,Atletico Madrid,2,2,1,2025/26
+23,Barcelona,Athletic Bilbao,3,1,-1,2025/26
+24,Barcelona,Real Sociedad,1,0,0,2025/26
+25,Barcelona,Sevilla,1,2,-1,2025/26
+26,Barcelona,Valencia,3,2,0,2025/26
+27,Barcelona,Real Betis,2,0,1,2025/26
+28,Barcelona,Villarreal,1,1,0,2025/26
+29,Barcelona,Las Palmas,2,1,0,2025/26
+30,Barcelona,Getafe,1,1,1,2025/26
+31,Barcelona,Mallorca,3,0,0,2025/26
+32,Barcelona,Osasuna,3,3,-1,2025/26
+33,Barcelona,Rayo Vallecano,0,0,0,2025/26
+34,Barcelona,Celta Vigo,1,0,-1,2025/26
+35,Barcelona,Alaves,0,0,0,2025/26
+36,Barcelona,Cadiz,2,1,0,2025/26
+37,Barcelona,Leganes,5,0,1,2025/26
+38,Barcelona,Espanyol,2,1,1,2025/26
+39,Girona,Real Madrid,3,2,-1,2025/26
+40,Girona,Barcelona,4,0,0,2025/26
+41,Girona,Atletico Madrid,4,2,-1,2025/26
+42,Girona,Athletic Bilbao,4,2,1,2025/26
+43,Girona,Real Sociedad,4,1,0,2025/26
+44,Girona,Sevilla,5,3,-1,2025/26
+45,Girona,Valencia,0,1,1,2025/26
+46,Girona,Real Betis,2,0,0,2025/26
+47,Girona,Villarreal,2,2,1,2025/26
+48,Girona,Las Palmas,0,0,0,2025/26
+49,Girona,Getafe,4,0,0,2025/26
+50,Girona,Mallorca,1,0,-1,2025/26
+51,Girona,Osasuna,4,0,1,2025/26
+52,Girona,Rayo Vallecano,3,2,1,2025/26
+53,Girona,Celta Vigo,1,0,0,2025/26
+54,Girona,Alaves,0,0,0,2025/26
+55,Girona,Cadiz,0,1,1,2025/26
+56,Girona,Leganes,0,0,0,2025/26
+57,Girona,Espanyol,1,0,0,2025/26
+58,Atletico Madrid,Real Madrid,1,2,0,2025/26
+59,Atletico Madrid,Barcelona,1,0,-1,2025/26
+60,Atletico Madrid,Girona,0,3,0,2025/26
+61,Atletico Madrid,Athletic Bilbao,3,2,0,2025/26
+62,Atletico Madrid,Real Sociedad,0,0,1,2025/26
+63,Atletico Madrid,Sevilla,1,0,1,2025/26
+64,Atletico Madrid,Valencia,0,1,-1,2025/26
+65,Atletico Madrid,Real Betis,5,0,1,2025/26
+66,Atletico Madrid,Villarreal,3,1,-1,2025/26
+67,Atletico Madrid,Las Palmas,4,2,-1,2025/26
+68,Atletico Madrid,Getafe,2,1,1,2025/26
+69,Atletico Madrid,Mallorca,5,0,1,2025/26
+70,Atletico Madrid,Osasuna,3,1,0,2025/26
+71,Atletico Madrid,Rayo Vallecano,2,0,0,2025/26
+72,Atletico Madrid,Celta Vigo,2,0,1,2025/26
+73,Atletico Madrid,Alaves,0,2,0,2025/26
+74,Atletico Madrid,Cadiz,2,3,1,2025/26
+75,Atletico Madrid,Leganes,0,1,1,2025/26
+76,Atletico Madrid,Espanyol,1,0,1,2025/26
+77,Athletic Bilbao,Real Madrid,1,0,1,2025/26
+78,Athletic Bilbao,Barcelona,4,2,1,2025/26
+79,Athletic Bilbao,Girona,0,1,-1,2025/26
+80,Athletic Bilbao,Atletico Madrid,2,3,-1,2025/26
+81,Athletic Bilbao,Real Sociedad,2,1,0,2025/26
+82,Athletic Bilbao,Sevilla,4,0,1,2025/26
+83,Athletic Bilbao,Valencia,2,3,0,2025/26
+84,Athletic Bilbao,Real Betis,2,4,1,2025/26
+85,Athletic Bilbao,Villarreal,2,0,0,2025/26
+86,Athletic Bilbao,Las Palmas,2,1,1,2025/26
+87,Athletic Bilbao,Getafe,3,0,-1,2025/26
+88,Athletic Bilbao,Mallorca,8,0,1,2025/26
+89,Athletic Bilbao,Osasuna,2,1,1,2025/26
+90,Athletic Bilbao,Rayo Vallecano,0,1,1,2025/26
+91,Athletic Bilbao,Celta Vigo,3,1,-1,2025/26
+92,Athletic Bilbao,Alaves,0,1,1,2025/26
+93,Athletic Bilbao,Cadiz,1,0,0,2025/26
+94,Athletic Bilbao,Leganes,2,1,1,2025/26
+95,Athletic Bilbao,Espanyol,3,1,0,2025/26
+96,Real Sociedad,Real Madrid,1,3,-1,2025/26
+97,Real Sociedad,Barcelona,1,0,0,2025/26
+98,Real Sociedad,Girona,0,0,1,2025/26
+99,Real Sociedad,Atletico Madrid,0,2,0,2025/26
+100,Real Sociedad,Athletic Bilbao,0,0,0,2025/26
+101,Real Sociedad,Sevilla,0,0,1,2025/26
+102,Real Sociedad,Valencia,0,0,1,2025/26
+103,Real Sociedad,Real Betis,0,0,0,2025/26
+104,Real Sociedad,Villarreal,1,2,0,2025/26
+105,Real Sociedad,Las Palmas,1,0,-1,2025/26
+106,Real Sociedad,Getafe,1,0,-1,2025/26
+107,Real Sociedad,Mallorca,2,0,1,2025/26
+108,Real Sociedad,Osasuna,0,0,-1,2025/26
+109,Real Sociedad,Rayo Vallecano,3,0,0,2025/26
+110,Real Sociedad,Celta Vigo,1,0,0,2025/26
+111,Real Sociedad,Alaves,1,0,1,2025/26
+112,Real Sociedad,Cadiz,4,0,1,2025/26
+113,Real Sociedad,Leganes,2,0,0,2025/26
+114,Real Sociedad,Espanyol,2,0,1,2025/26
+115,Sevilla,Real Madrid,1,0,-1,2025/26
+116,Sevilla,Barcelona,0,0,1,2025/26
+117,Sevilla,Girona,1,1,1,2025/26
+118,Sevilla,Atletico Madrid,2,4,0,2025/26
+119,Sevilla,Athletic Bilbao,3,1,1,2025/26
+120,Sevilla,Real Sociedad,1,1,1,2025/26
+121,Sevilla,Valencia,1,1,1,2025/26
+122,Sevilla,Real Betis,1,0,0,2025/26
+123,Sevilla,Villarreal,0,2,1,2025/26
+124,Sevilla,Las Palmas,3,0,1,2025/26
+125,Sevilla,Getafe,3,2,1,2025/26
+126,Sevilla,Mallorca,3,1,1,2025/26
+127,Sevilla,Osasuna,0,2,1,2025/26
+128,Sevilla,Rayo Vallecano,3,0,1,2025/26
+129,Sevilla,Celta Vigo,1,1,0,2025/26
+130,Sevilla,Alaves,1,1,-1,2025/26
+131,Sevilla,Cadiz,2,0,1,2025/26
+132,Sevilla,Leganes,3,0,-1,2025/26
+133,Sevilla,Espanyol,0,1,1,2025/26
+134,Valencia,Real Madrid,2,1,0,2025/26
+135,Valencia,Barcelona,0,2,-1,2025/26
+136,Valencia,Girona,3,1,1,2025/26
+137,Valencia,Atletico Madrid,0,3,0,2025/26
+138,Valencia,Athletic Bilbao,0,2,-1,2025/26
+139,Valencia,Real Sociedad,5,0,1,2025/26
+140,Valencia,Sevilla,1,3,0,2025/26
+141,Valencia,Real Betis,2,3,1,2025/26
+142,Valencia,Villarreal,0,1,0,2025/26
+143,Valencia,Las Palmas,1,2,1,2025/26
+144,Valencia,Getafe,2,0,1,2025/26
+145,Valencia,Mallorca,0,0,1,2025/26
+146,Valencia,Osasuna,2,1,0,2025/26
+147,Valencia,Rayo Vallecano,0,1,0,2025/26
+148,Valencia,Celta Vigo,0,2,0,2025/26
+149,Valencia,Alaves,1,1,1,2025/26
+150,Valencia,Cadiz,0,0,1,2025/26
+151,Valencia,Leganes,0,1,0,2025/26
+152,Valencia,Espanyol,1,0,0,2025/26
+153,Real Betis,Real Madrid,0,3,1,2025/26
+154,Real Betis,Barcelona,1,0,0,2025/26
+155,Real Betis,Girona,1,1,-1,2025/26
+156,Real Betis,Atletico Madrid,0,0,-1,2025/26
+157,Real Betis,Athletic Bilbao,0,1,-1,2025/26
+158,Real Betis,Real Sociedad,0,3,1,2025/26
+159,Real Betis,Sevilla,0,0,0,2025/26
+160,Real Betis,Valencia,0,0,-1,2025/26
+161,Real Betis,Villarreal,0,0,1,2025/26
+162,Real Betis,Las Palmas,2,0,0,2025/26
+163,Real Betis,Getafe,1,0,1,2025/26
+164,Real Betis,Mallorca,1,0,0,2025/26
+165,Real Betis,Osasuna,2,1,1,2025/26
+166,Real Betis,Rayo Vallecano,2,0,-1,2025/26
+167,Real Betis,Celta Vigo,1,0,0,2025/26
+168,Real Betis,Alaves,2,0,-1,2025/26
+169,Real Betis,Cadiz,1,0,1,2025/26
+170,Real Betis,Leganes,2,0,1,2025/26
+171,Real Betis,Espanyol,0,2,1,2025/26
+172,Villarreal,Real Madrid,1,3,0,2025/26
+173,Villarreal,Barcelona,0,1,1,2025/26
+174,Villarreal,Girona,1,1,0,2025/26
+175,Villarreal,Atletico Madrid,1,4,-1,2025/26
+176,Villarreal,Athletic Bilbao,1,0,1,2025/26
+177,Villarreal,Real Sociedad,1,1,0,2025/26
+178,Villarreal,Sevilla,3,0,1,2025/26
+179,Villarreal,Valencia,2,1,-1,2025/26
+180,Villarreal,Real Betis,1,2,1,2025/26
+181,Villarreal,Las Palmas,5,0,0,2025/26
+182,Villarreal,Getafe,1,1,0,2025/26
+183,Villarreal,Mallorca,1,0,-1,2025/26
+184,Villarreal,Osasuna,0,1,-1,2025/26
+185,Villarreal,Rayo Vallecano,5,1,-1,2025/26
+186,Villarreal,Celta Vigo,1,0,0,2025/26
+187,Villarreal,Alaves,2,0,0,2025/26
+188,Villarreal,Cadiz,2,1,0,2025/26
+189,Villarreal,Leganes,0,1,1,2025/26
+190,Villarreal,Espanyol,4,1,-1,2025/26
+191,Las Palmas,Real Madrid,4,2,0,2025/26
+192,Las Palmas,Barcelona,0,1,1,2025/26
+193,Las Palmas,Girona,0,0,1,2025/26
+194,Las Palmas,Atletico Madrid,1,1,-1,2025/26
+195,Las Palmas,Athletic Bilbao,1,3,-1,2025/26
+196,Las Palmas,Real Sociedad,0,1,0,2025/26
+197,Las Palmas,Sevilla,2,0,-1,2025/26
+198,Las Palmas,Valencia,0,0,1,2025/26
+199,Las Palmas,Real Betis,0,0,-1,2025/26
+200,Las Palmas,Villarreal,3,2,-1,2025/26
+201,Las Palmas,Getafe,1,0,1,2025/26
+202,Las Palmas,Mallorca,1,0,0,2025/26
+203,Las Palmas,Osasuna,0,0,-1,2025/26
+204,Las Palmas,Rayo Vallecano,4,0,-1,2025/26
+205,Las Palmas,Celta Vigo,0,0,0,2025/26
+206,Las Palmas,Alaves,1,0,-1,2025/26
+207,Las Palmas,Cadiz,0,1,0,2025/26
+208,Las Palmas,Leganes,2,0,0,2025/26
+209,Las Palmas,Espanyol,0,2,0,2025/26
+210,Getafe,Real Madrid,3,3,-1,2025/26
+211,Getafe,Barcelona,1,1,-1,2025/26
+212,Getafe,Girona,1,3,0,2025/26
+213,Getafe,Atletico Madrid,2,1,1,2025/26
+214,Getafe,Athletic Bilbao,1,3,0,2025/26
+215,Getafe,Real Sociedad,1,2,0,2025/26
+216,Getafe,Sevilla,1,1,1,2025/26
+217,Getafe,Valencia,0,4,0,2025/26
+218,Getafe,Real Betis,0,0,-1,2025/26
+219,Getafe,Villarreal,1,2,1,2025/26
+220,Getafe,Las Palmas,0,0,-1,2025/26
+221,Getafe,Mallorca,2,0,1,2025/26
+222,Getafe,Osasuna,1,1,0,2025/26
+223,Getafe,Rayo Vallecano,1,1,0,2025/26
+224,Getafe,Celta Vigo,1,1,1,2025/26
+225,Getafe,Alaves,0,1,1,2025/26
+226,Getafe,Cadiz,2,2,-1,2025/26
+227,Getafe,Leganes,2,0,-1,2025/26
+228,Getafe,Espanyol,2,0,-1,2025/26
+229,Mallorca,Real Madrid,1,1,1,2025/26
+230,Mallorca,Barcelona,1,2,1,2025/26
+231,Mallorca,Girona,0,2,1,2025/26
+232,Mallorca,Atletico Madrid,2,0,1,2025/26
+233,Mallorca,Athletic Bilbao,0,0,0,2025/26
+234,Mallorca,Real Sociedad,0,2,-1,2025/26
+235,Mallorca,Sevilla,0,1,0,2025/26
+236,Mallorca,Valencia,0,0,1,2025/26
+237,Mallorca,Real Betis,0,0,1,2025/26
+238,Mallorca,Villarreal,2,0,0,2025/26
+239,Mallorca,Las Palmas,1,0,1,2025/26
+240,Mallorca,Getafe,0,1,-1,2025/26
+241,Mallorca,Osasuna,2,1,-1,2025/26
+242,Mallorca,Rayo Vallecano,1,0,-1,2025/26
+243,Mallorca,Celta Vigo,1,0,0,2025/26
+244,Mallorca,Alaves,0,0,1,2025/26
+245,Mallorca,Cadiz,0,1,-1,2025/26
+246,Mallorca,Leganes,2,0,1,2025/26
+247,Mallorca,Espanyol,0,2,0,2025/26
+248,Osasuna,Real Madrid,1,0,1,2025/26
+249,Osasuna,Barcelona,2,2,1,2025/26
+250,Osasuna,Girona,1,3,0,2025/26
+251,Osasuna,Atletico Madrid,2,1,0,2025/26
+252,Osasuna,Athletic Bilbao,0,3,-1,2025/26
+253,Osasuna,Real Sociedad,1,0,-1,2025/26
+254,Osasuna,Sevilla,0,2,-1,2025/26
+255,Osasuna,Valencia,1,0,-1,2025/26
+256,Osasuna,Real Betis,0,0,0,2025/26
+257,Osasuna,Villarreal,0,1,-1,2025/26
+258,Osasuna,Las Palmas,0,1,-1,2025/26
+259,Osasuna,Getafe,0,0,1,2025/26
+260,Osasuna,Mallorca,0,1,0,2025/26
+261,Osasuna,Rayo Vallecano,2,0,1,2025/26
+262,Osasuna,Celta Vigo,2,2,1,2025/26
+263,Osasuna,Alaves,0,0,-1,2025/26
+264,Osasuna,Cadiz,0,0,1,2025/26
+265,Osasuna,Leganes,0,0,-1,2025/26
+266,Osasuna,Espanyol,1,0,0,2025/26
+267,Rayo Vallecano,Real Madrid,0,2,1,2025/26
+268,Rayo Vallecano,Barcelona,2,3,-1,2025/26
+269,Rayo Vallecano,Girona,0,1,1,2025/26
+270,Rayo Vallecano,Atletico Madrid,1,3,-1,2025/26
+271,Rayo Vallecano,Athletic Bilbao,3,3,-1,2025/26
+272,Rayo Vallecano,Real Sociedad,2,1,-1,2025/26
+273,Rayo Vallecano,Sevilla,0,2,0,2025/26
+274,Rayo Vallecano,Valencia,0,3,-1,2025/26
+275,Rayo Vallecano,Real Betis,0,0,-1,2025/26
+276,Rayo Vallecano,Villarreal,3,1,0,2025/26
+277,Rayo Vallecano,Las Palmas,0,0,0,2025/26
+278,Rayo Vallecano,Getafe,0,1,0,2025/26
+279,Rayo Vallecano,Mallorca,0,0,0,2025/26
+280,Rayo Vallecano,Osasuna,0,1,1,2025/26
+281,Rayo Vallecano,Celta Vigo,1,2,0,2025/26
+282,Rayo Vallecano,Alaves,0,0,1,2025/26
+283,Rayo Vallecano,Cadiz,1,0,0,2025/26
+284,Rayo Vallecano,Leganes,3,0,-1,2025/26
+285,Rayo Vallecano,Espanyol,2,1,1,2025/26
+286,Celta Vigo,Real Madrid,1,1,-1,2025/26
+287,Celta Vigo,Barcelona,0,2,1,2025/26
+288,Celta Vigo,Girona,1,1,0,2025/26
+289,Celta Vigo,Atletico Madrid,1,2,1,2025/26
+290,Celta Vigo,Athletic Bilbao,0,3,0,2025/26
+291,Celta Vigo,Real Sociedad,3,1,1,2025/26
+292,Celta Vigo,Sevilla,1,2,1,2025/26
+293,Celta Vigo,Valencia,1,1,1,2025/26
+294,Celta Vigo,Real Betis,0,1,0,2025/26
+295,Celta Vigo,Villarreal,0,2,0,2025/26
+296,Celta Vigo,Las Palmas,0,1,1,2025/26
+297,Celta Vigo,Getafe,0,0,0,2025/26
+298,Celta Vigo,Mallorca,2,1,0,2025/26
+299,Celta Vigo,Osasuna,3,0,0,2025/26
+300,Celta Vigo,Rayo Vallecano,1,0,-1,2025/26
+301,Celta Vigo,Alaves,1,0,1,2025/26
+302,Celta Vigo,Cadiz,1,0,1,2025/26
+303,Celta Vigo,Leganes,1,0,1,2025/26
+304,Celta Vigo,Espanyol,2,0,-1,2025/26
+305,Alaves,Real Madrid,2,2,-1,2025/26
+306,Alaves,Barcelona,1,1,0,2025/26
+307,Alaves,Girona,0,2,0,2025/26
+308,Alaves,Atletico Madrid,2,1,-1,2025/26
+309,Alaves,Athletic Bilbao,1,3,-1,2025/26
+310,Alaves,Real Sociedad,0,3,-1,2025/26
+311,Alaves,Sevilla,0,1,1,2025/26
+312,Alaves,Valencia,1,1,-1,2025/26
+313,Alaves,Real Betis,1,3,0,2025/26
+314,Alaves,Villarreal,0,2,-1,2025/26
+315,Alaves,Las Palmas,2,0,-1,2025/26
+316,Alaves,Getafe,0,1,0,2025/26
+317,Alaves,Mallorca,2,2,-1,2025/26
+318,Alaves,Osasuna,1,1,0,2025/26
+319,Alaves,Rayo Vallecano,0,0,1,2025/26
+320,Alaves,Celta Vigo,0,3,1,2025/26
+321,Alaves,Cadiz,1,0,1,2025/26
+322,Alaves,Leganes,0,0,0,2025/26
+323,Alaves,Espanyol,0,0,0,2025/26
+324,Cadiz,Real Madrid,0,0,-1,2025/26
+325,Cadiz,Barcelona,0,2,-1,2025/26
+326,Cadiz,Girona,0,1,1,2025/26
+327,Cadiz,Atletico Madrid,0,4,-1,2025/26
+328,Cadiz,Athletic Bilbao,0,1,0,2025/26
+329,Cadiz,Real Sociedad,0,0,-1,2025/26
+330,Cadiz,Sevilla,0,3,0,2025/26
+331,Cadiz,Valencia,0,0,0,2025/26
+332,Cadiz,Real Betis,1,1,1,2025/26
+333,Cadiz,Villarreal,0,4,1,2025/26
+334,Cadiz,Las Palmas,0,1,0,2025/26
+335,Cadiz,Getafe,0,0,0,2025/26
+336,Cadiz,Mallorca,0,0,-1,2025/26
+337,Cadiz,Osasuna,0,4,0,2025/26
+338,Cadiz,Rayo Vallecano,0,0,-1,2025/26
+339,Cadiz,Celta Vigo,0,2,-1,2025/26
+340,Cadiz,Alaves,1,1,0,2025/26
+341,Cadiz,Leganes,0,1,0,2025/26
+342,Cadiz,Espanyol,0,0,0,2025/26
+343,Leganes,Real Madrid,0,0,-1,2025/26
+344,Leganes,Barcelona,2,1,1,2025/26
+345,Leganes,Girona,0,1,-1,2025/26
+346,Leganes,Atletico Madrid,0,1,1,2025/26
+347,Leganes,Athletic Bilbao,0,2,1,2025/26
+348,Leganes,Real Sociedad,0,0,0,2025/26
+349,Leganes,Sevilla,0,2,1,2025/26
+350,Leganes,Valencia,2,2,1,2025/26
+351,Leganes,Real Betis,1,0,-1,2025/26
+352,Leganes,Villarreal,1,1,0,2025/26
+353,Leganes,Las Palmas,0,1,0,2025/26
+354,Leganes,Getafe,0,2,1,2025/26
+355,Leganes,Mallorca,3,1,-1,2025/26
+356,Leganes,Osasuna,1,1,-1,2025/26
+357,Leganes,Rayo Vallecano,2,0,0,2025/26
+358,Leganes,Celta Vigo,1,0,1,2025/26
+359,Leganes,Alaves,1,0,0,2025/26
+360,Leganes,Cadiz,0,0,0,2025/26
+361,Leganes,Espanyol,1,0,0,2025/26
+362,Espanyol,Real Madrid,0,1,-1,2025/26
+363,Espanyol,Barcelona,2,2,1,2025/26
+364,Espanyol,Girona,1,1,0,2025/26
+365,Espanyol,Atletico Madrid,0,0,-1,2025/26
+366,Espanyol,Athletic Bilbao,0,1,-1,2025/26
+367,Espanyol,Real Sociedad,0,1,-1,2025/26
+368,Espanyol,Sevilla,2,1,1,2025/26
+369,Espanyol,Valencia,1,1,-1,2025/26
+370,Espanyol,Real Betis,1,1,1,2025/26
+371,Espanyol,Villarreal,0,1,0,2025/26
+372,Espanyol,Las Palmas,0,1,0,2025/26
+373,Espanyol,Getafe,1,1,-1,2025/26
+374,Espanyol,Mallorca,0,0,1,2025/26
+375,Espanyol,Osasuna,1,1,-1,2025/26
+376,Espanyol,Rayo Vallecano,0,0,1,2025/26
+377,Espanyol,Celta Vigo,0,4,1,2025/26
+378,Espanyol,Alaves,1,0,0,2025/26
+379,Espanyol,Cadiz,1,0,0,2025/26
+380,Espanyol,Leganes,0,0,0,2025/26
